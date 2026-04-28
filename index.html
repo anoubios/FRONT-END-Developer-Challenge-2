@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results summary component</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="background">
+
+            <h3 id="h3">Your Result</h3>
+
+            <div class="result">
+                <span id="score">76</span>
+                <span id="total">of 100</span>
+            </div>
+
+            <span id="Great">Great</span>
+            <span id="Text">You scored higher than 65% of the people who have taken these tests.</span>
+        </div>
+
+                <div class="summary-container">
+            <h4 id="tSummary">Summary</h4>
+    
+            <div class="summary">
+                <!-- Рядок Reaction -->
+                <div class="stat-row reaction">
+                    <!-- ГРУПУЄМО іконку і назву -->
+                    <div class="title-group">
+                        <img src="images/icon-reaction.svg" alt="Reaction Icon">
+                        <span class="icon" id="Reaction">Reaction</span>
+                    </div>
+                    <div class="score-container">
+                        <span class="score-number">80</span>
+                        <span class="score-100"> / 100</span>
+                    </div>
+                </div>
+
+                <!-- Рядок Memory -->
+                <div class="stat-row memory">
+                    <div class="title-group">
+                        <img src="images/icon-memory.svg" alt="Memory Icon">
+                        <span class="icon" id="Memory">Memory</span>
+                    </div>
+                    <div class="score-container">
+                        <span class="score-number">92</span>
+                        <span class="score-100"> / 100</span>
+                    </div>
+                </div>
+
+                <!-- Рядок Verbal -->
+                <div class="stat-row verbal">
+                    <div class="title-group">
+                        <img src="images/icon-verbal.svg" alt="Verbal Icon">
+                        <span class="icon" id="Verbal">Verbal</span>
+                    </div>
+                    <div class="score-container">
+                        <span class="score-number">61</span>
+                        <span class="score-100"> / 100</span>
+                    </div>
+                </div>
+
+                <!-- Рядок Visual -->
+                <div class="stat-row visual">
+                    <div class="title-group">
+                        <img src="images/icon-visual.svg" alt="Visual Icon">
+                        <span class="icon" id="Visual">Visual</span>
+                    </div>
+                    <div class="score-container">
+                        <span class="score-number">73</span>
+                        <span class="score-100"> / 100</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- КНОПКА ТЕПЕР ТУТ (всередині summary-container) -->
+            <button id="button">Continue</button>
+            
+        </div> <!-- Кінець summary-container -->
+    </div> <!-- Кінець загального container -->
+</body>
+</html>
